@@ -1,0 +1,24 @@
+# =============================================================================
+# AAPL Trading Bot - Requirements
+# =============================================================================
+# Install with: pip install -r requirements.txt
+# For development: pip install -r requirements-dev.txt
+# =============================================================================
+
+# IBKR API client (maintained fork of ib_insync)
+ib_async>=1.0.0
+
+# Configuration
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Timezone handling
+pytz>=2024.1
+
+# Logging
+structlog>=24.1.0
