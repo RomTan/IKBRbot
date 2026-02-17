@@ -1,0 +1,20 @@
+# =============================================================================
+# AAPL Trading Bot - Development Requirements
+# =============================================================================
+# Install with: pip install -r requirements-dev.txt
+# =============================================================================
+
+# Include base requirements
+-r requirements.txt
+
+# Testing
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
+pytest-cov>=4.1.0
+
+# Code quality
+ruff>=0.3.0
+mypy>=1.8.0
+
+# Backtest visualization
+matplotlib>=3.8.0
